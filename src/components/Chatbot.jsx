@@ -3,6 +3,8 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import CloseIcon from "@mui/icons-material/Close";
+import React from 'react';
+import { DotLottieReact } from '@lottiefiles/dotlottie-react';
 
 export default function Chatbot(){
  const [showChatbot, setShowChatbot] = useState(false);
@@ -33,9 +35,14 @@ export default function Chatbot(){
               transition={{ duration: 0.25 }}
               onClick={() => setShowChatbot(true)}
               aria-label="Open chatbot"
-              className={`fixed h-15 w-15 bottom-5 right-5 bg-gradient-to-br from-red-400 to-indigo-100 text-white  rounded-full shadow-xl hover:from-red-700 hover:to-indigo-700 z-50 ${showChatbot? 'hidden' : ''}`}
+              className={`fixed h-35 w-35 bottom-5 right-5  text-white  rounded-full shadow-xl  z-50 ${showChatbot? 'hidden' : ''}`}
             >
-              💬
+              {/* 💬 */}
+              <DotLottieReact
+                   src="https://lottie.host/7e8ffe2c-f103-4c7b-9872-70e36a6b8689/3JyiFbbNMB.lottie"
+                   loop
+                   autoplay
+                /> 
             </motion.button>
           ) : (
             // 🪟 Chatbot Frame
